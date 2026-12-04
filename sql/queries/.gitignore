@@ -1,0 +1,67 @@
+# Datasets
+*.csv
+*.parquet
+*.xlsx
+
+# Trained ML models
+*.pkl
+*.joblib
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Credentials
+.env
+.env.*
+*.pem
+
+# Database backups
+*.dump
+*.backup
+
+# Compressed files
+*.zip
+
+.venv/
+.env
+.env.*
+*.csv
+*.zip
+*.pkl
+*.joblib
+*.parquet
+*.exe
+*.backup
+*.dump
+.ipynb_checkpoints/
+
+# Unnecessary files
+*.pdf
+*.zip
+*.lnk
+*.exe
+
+# Dataset
+diabetes+130-us+hospitals+for+years+1999-2008/
+
+# Credentials
+.env
+.env.*
+python/config.py
+
+# Patient-level outputs
+outputs_readmitflow_uci/test_predictions.csv
+outputs_readmitflow_uci/split_manifest.csv
+
+# Models and cache
+*.pkl
+*.joblib
+.venv/
+.ipynb_checkpoints/

@@ -1,0 +1,15 @@
+# Data Engineering & DB Connection
+pandas==2.2.2
+numpy==1.26.4
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.31
+
+# Machine Learning
+scikit-learn==1.5.0
+lightgbm==4.3.0
+torch==2.3.1
+
+# API & Deployment
+fastapi==0.111.0
+uvicorn==0.30.1
+

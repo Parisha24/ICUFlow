@@ -1,0 +1,4 @@
+SELECT
+    current_user,
+    current_database(),
+    inet_server_port();
